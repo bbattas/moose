@@ -4,7 +4,7 @@
 # Created Date: Wednesday November 18th 2026
 # Author: Brandon Battas (bbattas@ufl.edu)
 # -----
-# Last Modified: Wednesday November 18th 2026
+# Last Modified: Monday December 14th 2026
 # Modified By: Brandon Battas
 # -----
 # Description:
@@ -421,7 +421,7 @@
   nl_rel_tol = 1e-6 #6 #default is 1e-8
   # nl_abs_tol = 1e-14 #only needed when near equilibrium or veeeery small dt
   # start_time = 0
-  end_time = 10000 #1e8
+  end_time = 500 #10000 #1e8
   # num_steps = 0
   # steady_state_detection = true
   # # From tonks ode input
