@@ -4,7 +4,7 @@
 # Created Date: Wednesday October 28th 2026
 # Author: Brandon Battas (bbattas@ufl.edu)
 # -----
-# Last Modified: Wednesday October 28th 2026
+# Last Modified: Wednesday December 16th 2026
 # Modified By: Brandon Battas
 # -----
 # Description:
@@ -296,16 +296,16 @@
 
   start_time = 0.0
   # num_steps = 0
-  end_time = 8
-  dt = 0.01
-  # [TimeStepper]
-  #   type = IterationAdaptiveDT
-  #   dt = 0.01 #0.001
-  #   # cutback_factor = 0.9
-  #   # growth_factor = 1.1
-  #   optimal_iterations = 6
-  #   linear_iteration_ratio = 1e5
-  # []
+  end_time = 1.5
+  # dt = 0.01
+  [TimeStepper]
+    type = IterationAdaptiveDT
+    dt = 0.01 #0.001
+    # cutback_factor = 0.9
+    # growth_factor = 1.1
+    optimal_iterations = 6
+    linear_iteration_ratio = 1e5
+  []
 
   automatic_scaling = true
   compute_scaling_once = true #SET TO TRUE TO SPEED UP
